@@ -36,7 +36,7 @@ zig build test                  # 6 unit tests
 
 ## Credit
 
-Concept adapted from [Zach Wilson](https://www.linkedin.com/in/eczachly) (DataExpert.io). Frontier port by Sean Collins (`sean@sunlitmoon.online`).
+Concept adapted from [Zach Wilson](https://www.linkedin.com/in/eczachly) (DataExpert.io). Frontier port by SMC17.
 
 ## License
 
